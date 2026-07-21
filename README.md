@@ -1,5 +1,8 @@
 # Smart Battery Dispatch — AI-Driven Energy Trading Simulation
 
+[![tests](https://github.com/adityabadagandi/smart_battery_dispatch/actions/workflows/tests.yml/badge.svg)](https://github.com/adityabadagandi/smart_battery_dispatch/actions/workflows/tests.yml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
+
 A simulation study of **battery energy arbitrage on the German day-ahead electricity market**:
 how much revenue can a small battery earn by charging when electricity is cheap and
 discharging when it is expensive — and how close does a simple, realistic strategy get to the
