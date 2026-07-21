@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+data/battery.db
+results/
+.venv/
